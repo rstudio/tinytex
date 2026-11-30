@@ -76,6 +76,7 @@ lineno
 lipsum
 listings
 logreq
+ltablex
 ltxkeys
 ly1
 makecell
@@ -167,6 +168,7 @@ vruler
 wallpaper
 wrapfig
 xargs
+xltabular
 xltxtra
 xpatch
 xstring
