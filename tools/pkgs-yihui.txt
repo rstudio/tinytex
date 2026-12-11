@@ -33,6 +33,7 @@ count1to
 courier
 crop
 csquotes
+ctablestack
 datetime
 dblfloatfix
 doclicense
@@ -78,6 +79,7 @@ listings
 logreq
 ltablex
 ltxkeys
+luatexbase
 ly1
 makecell
 makeindex
@@ -126,6 +128,7 @@ revtex4-1
 roboto
 rsfs
 sectsty
+selnolig
 seqsplit
 setspace
 sidecap
